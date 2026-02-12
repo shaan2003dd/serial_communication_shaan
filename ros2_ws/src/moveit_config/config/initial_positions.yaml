@@ -1,0 +1,8 @@
+# Default initial positions for my_robot's ros2_control fake system
+
+initial_positions:
+  BASE_Slider-1: 0
+  LINK1_Revolute-2: 0
+  LINK2_Revolute-3: 0
+  LINK3_Revolute-4: 0
+  LINK4_Revolute-5: 0
